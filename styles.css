@@ -438,3 +438,68 @@ html{scroll-padding-top:32px}
 }
 @media(min-width:1201px) and (max-width:1350px){.descriptor{display:none}}
 @media(max-width:850px){.scene{background-image:url('assets/hero-scene-mobile.webp')}}
+
+/* Local readability pass: existing media, typography families and palette retained. */
+.mobile-contact{visibility:hidden;opacity:0;pointer-events:none}
+.mobile-contact.is-visible{visibility:visible;opacity:1;pointer-events:auto}
+@media(min-width:851px){
+ .glass small,.case-context-note,.mini-case .mini-case-type,
+ .mini-case-visual small,.project-preview .preview-caption small,
+ .abstract-top span,.process-aside-note,.about-art-note,
+ .footer-inner p span,.section-tag{font-size:14px;line-height:1.6}
+ .abstract-flow b,.abstract-screen p,.contact-fine{font-size:15px;line-height:1.7}
+}
+@media(max-width:850px){
+ .identity small{font-size:13px;letter-spacing:.22em}
+ .eyebrow,.eyebrow b,.section-tag,.bottom-note,
+ .mini-case .mini-case-type,.case-context-note,
+ .mini-case-visual small,.project-preview .preview-caption small,
+ .abstract-top span,.process-aside-note,.about-art-note,
+ .footer-inner p span,.contact-label{font-size:13px;line-height:1.6}
+ .eyebrow{letter-spacing:.1em}
+ .eyebrow b{padding:0 3px}
+ .skills span,.product-content span,.catalog-tail,.mini-links a,
+ .abstract-flow b,.abstract-screen p,.contact-fine{font-size:14px;line-height:1.65}
+ .intro,.catalog-heading p,.editorial-heading>p,.cluster-heading p:last-child,
+ .mini-case-body p:not(.mini-case-type),.case-bottom-line p,.process-step p,
+ .about-info>p:not(.section-tag),.about-points span,.contact-layout>div>p:not(.section-tag){font-size:16px;line-height:1.65}
+ .button,.editorial-link,.footer-inner{font-size:15px}
+ .project-preview .preview-caption{align-items:flex-start;flex-wrap:wrap}
+ .project-preview .preview-caption small{max-width:100%;text-align:left}
+ .contact-label{font-size:13px!important}
+ .mobile-contact{font-size:16px}
+}
+@media(max-width:560px){
+ .actions .button{width:100%;min-height:52px}
+ .hero .actions{gap:12px}
+ .about-art-note{left:20px;right:20px;letter-spacing:.08em}
+}
+@media(max-width:560px) and (max-height:700px) and (orientation:portrait){
+ .hero{--hero-media-height:clamp(180px,calc(100svh - 435px),240px)}
+ .scene,.hero-video,.shade{height:var(--hero-media-height)}
+ .scene{background-size:cover;background-position:center top}
+ .hero-video{object-position:center top}
+ .hero-inner{padding-top:calc(var(--hero-media-height) + 12px)}
+ .eyebrow{margin-bottom:8px}
+ .copy h1{font-size:clamp(30px,8vw,34px);line-height:1.05}
+ .intro{margin:12px 0 16px;line-height:1.5}
+ .actions .button{min-height:48px}
+}
+@media(max-width:850px) and (max-height:500px) and (orientation:landscape){
+ .scene,.hero-video,.shade{width:35%;height:100%;bottom:0}
+ .scene,.hero-video{object-position:50% 35%;background-position:50% 35%}
+ .shade{background:linear-gradient(90deg,transparent 55%,#160e0b 100%)}
+ .hero-inner{padding-top:88px;padding-bottom:36px}
+ .copy{width:62%;margin-left:auto}
+ .copy h1{font-size:26px;line-height:1.08}
+ .eyebrow{margin-bottom:8px;letter-spacing:.04em}
+ .intro{margin:10px 0 14px;line-height:1.5}
+ .actions .button{min-height:48px}
+ .bottom-note{margin-top:28px}
+}
+
+/* 27 ноября: компактная подпись студии, график ноутбука открыт. */
+.header .identity{align-items:flex-start}
+.header .identity small{margin:0;font-size:13px;line-height:1.5;letter-spacing:.22em}
+@media(min-width:851px){.landing{right:31%;top:49%}}
+@media(min-width:851px) and (max-width:1200px){.landing{right:22%;top:50%}}

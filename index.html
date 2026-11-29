@@ -9,16 +9,22 @@
 <link rel="preload" href="assets/hero-scene-mobile.webp" as="image" fetchpriority="high" media="(max-width:850px)">
 <link rel="preload" href="assets/fonts/prata-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css?v=2">
-<link rel="stylesheet" href="styles.css?v=16-responsive-media">
+<style>
+@font-face{font-family:Prata;font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/prata-400.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/manrope-400.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/manrope-500.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/manrope-600.woff2') format('woff2')}
+@font-face{font-family:Manrope;font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/manrope-700.woff2') format('woff2')}
+</style>
+<link rel="stylesheet" href="styles.css?v=19-mobile-framing">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://chips8322.github.io/svetlana-digital-portfolio/">
 </head>
 <body>
-<header class="header wrap"><a class="identity" href="#home"><span>Светлана Щукина</span><small>DIGITAL STUDIO</small></a><span class="descriptor"><i></i> Цифровые решения для бизнеса</span><button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav" class="nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#cases">Кейсы</a><a href="#process">Процесс</a><a href="#about">Обо мне</a><a href="#contacts">Контакты</a></nav></header>
+<header class="header wrap"><a class="identity" href="#home" aria-label="Digital Studio — в начало страницы"><small>DIGITAL STUDIO</small></a><span class="descriptor"><i></i> Цифровые решения для бизнеса</span><button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav" class="nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#cases">Кейсы</a><a href="#process">Процесс</a><a href="#about">Обо мне</a><a href="#contacts">Контакты</a></nav></header>
 <main>
 <section id="home" class="hero">
-  <div class="scene" aria-hidden="true"></div><video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-scene-mobile.webp" aria-hidden="true"><source src="assets/hero-loop.mp4" type="video/mp4"></video><div class="shade" aria-hidden="true"></div>
+  <div class="scene" aria-hidden="true"></div><video class="hero-video" autoplay muted loop playsinline preload="none" aria-hidden="true"><source data-src="assets/hero-loop.mp4" type="video/mp4"></video><div class="shade" aria-hidden="true"></div>
   <div class="wrap hero-inner">
    <div class="copy"><div class="eyebrow">ТЕХНОЛОГИИ <b>×</b> БИЗНЕС <b>×</b> ЛЮДИ</div>
    <h1>Цифровые решения,<br>которые работают<br><em>на ваш бизнес</em></h1>
@@ -132,5 +138,5 @@
 </main>
 <footer class="site-footer"><div class="wrap footer-inner"><p>Светлана Щукина <span>Цифровые решения для бизнеса</span></p><nav aria-label="Контакты в подвале"><a href="https://t.me/svetlana_print" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="https://vk.ru/svetlana_print" target="_blank" rel="noopener noreferrer">ВКонтакте ↗</a></nav></div></footer>
 <a class="button button-main mobile-contact" href="#contacts">Обсудить проект <span aria-hidden="true">↗</span></a>
-<script src="script.js"></script>
+<script src="script.js?v=17-local-readability" defer></script>
 </body></html>
