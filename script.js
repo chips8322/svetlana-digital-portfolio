@@ -9,12 +9,20 @@ const hero=document.querySelector('.hero');
 const heroVideo=document.querySelector('.hero-video');
 if(hero&&heroVideo){
   const markReady=()=>hero.classList.add('video-ready');
-  heroVideo.addEventListener('playing', markReady, {once:true});
+  const revealFirstFrame=()=>{
+    if('requestVideoFrameCallback' in heroVideo){
+      heroVideo.requestVideoFrameCallback(markReady);
+    }else if(heroVideo.readyState>=2&&heroVideo.videoWidth>0){
+      requestAnimationFrame(()=>requestAnimationFrame(markReady));
+    }
+  };
+  heroVideo.addEventListener('playing', revealFirstFrame, {once:true});
   heroVideo.addEventListener('error', ()=>hero.classList.remove('video-ready'));
   const startVideo=async()=>{
     const sceneImage=new Image();
     sceneImage.src=matchMedia('(max-width:850px)').matches
       ?'assets/hero-scene-mobile.webp':'assets/hero-scene-fast.webp';
+    heroVideo.poster=sceneImage.src;
     await Promise.all([sceneImage.decode().catch(()=>{}),document.fonts.ready]);
     // Let the full-quality static scene paint before requesting the original clip.
     requestAnimationFrame(()=>requestAnimationFrame(()=>{

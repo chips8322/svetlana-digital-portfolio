@@ -503,3 +503,9 @@ html{scroll-padding-top:32px}
 .header .identity small{margin:0;font-size:13px;line-height:1.5;letter-spacing:.22em}
 @media(min-width:851px){.landing{right:31%;top:49%}}
 @media(min-width:851px) and (max-width:1200px){.landing{right:22%;top:50%}}
+
+/* Keep the original still underneath the opaque video, including stalled playback. */
+.hero.video-ready .scene{opacity:1;visibility:visible}
+.hero .hero-video{transition:opacity .28s ease}
+.hero:not(.video-ready) .hero-video{opacity:0!important}
+.hero.video-ready .hero-video{opacity:1!important}
